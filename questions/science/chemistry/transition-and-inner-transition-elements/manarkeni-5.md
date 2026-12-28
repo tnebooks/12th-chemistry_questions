@@ -1,0 +1,16 @@
+---
+choices:
+  - "(i)-(p), (ii)-(q), (iii)-(r)"
+  - "(i)-(q), (ii)-(r), (iii)-(s)"
+  - "(i)-(q), (ii)-(p), (iii)-(s)"
+answers:
+  - "(i)-(r), (ii)-(s), (iii)-(p)"
+tags:
+  - "manarkeni"
+---
+**Match the entries in Column A with the suitable entries in column B.
+
+![](question-8496-1.png)**
+
+---
+Scandium only shows +3 oxidation state. Manganese shows the maximum number of oxidation states. Copper is able to show +1 oxidation state.
