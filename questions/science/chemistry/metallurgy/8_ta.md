@@ -1,4 +1,4 @@
-﻿---
+---
 choices:
   - "உருக்குதல் (Smelting)"
   - "சுண்ணமாக்கல் (Calcination)"
