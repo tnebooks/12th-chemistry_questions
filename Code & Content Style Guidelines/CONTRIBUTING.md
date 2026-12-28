@@ -1,0 +1,3 @@
+- Keep formatting clean and consistent.
+- Ensure accuracy in all educational contents, questions, or materials provided.
+- Avoid committing unnecessary binary or temporary files.

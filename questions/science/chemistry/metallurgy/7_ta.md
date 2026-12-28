@@ -1,4 +1,4 @@
-﻿---
+---
 choices:
   - "A-(i), B-(ii), C-(iii), D-(iv)"
   - "A-(i), B-(ii), C-(iii), D-(v)"

@@ -1,4 +1,4 @@
-﻿---
+---
 choices:
   - "2Zn + O2 → 2ZnO"
   - "2ZnS + 3O2 → 2ZnO + 2SO2"
